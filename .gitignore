@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────────
+# Root .gitignore for the bmad-citcon repo.
+# The app subtree has its own trend-tracker-demo/.gitignore;
+# this file protects the repo ROOT, _bmad/, and .claude/, which are
+# otherwise unprotected.
+# ─────────────────────────────────────────────────────────────────
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Secrets & env — never commit real env files
+.env
+.env.*
+!.env.example
+
+# Databases / local data dumps
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Keys / certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# Dependencies / build output (safety net for tooling run from the root)
+node_modules/
+dist/
+build/
+
+# Claude Code — personal/machine-local settings (records local shell history)
+.claude/settings.local.json
+
+# BMad — personal install config (holds your name etc.); team config stays committed
+_bmad/config.user.toml
+_bmad/**/*.user.toml

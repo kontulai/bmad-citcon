@@ -1,0 +1,77 @@
+# generated: 2026-05-23
+# last_updated: 2026-05-24
+# project: bmad-citcon
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - Developer typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2026-05-23
+last_updated: 2026-05-24
+project: bmad-citcon
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: done
+  1-1-project-scaffold-and-tooling-foundation: done
+  1-2-register-an-anonymous-account: done
+  1-3-claim-a-unique-pseudonym-and-emoji-avatar: done
+  1-4-sign-in-sign-out-and-password-reset: done
+  1-5-set-an-optional-target-weight-and-unit: done
+  epic-1-retrospective: done
+
+  epic-2: done
+  2-1-log-a-daily-weigh-in-via-keypad: done
+  2-2-ewma-trend-engine: done
+  2-3-render-the-trend-chart-as-server-side-svg-with-color-coded-points: done
+  2-4-selectable-chart-time-ranges: done
+  2-5-daily-deficit-excess-readout: done
+  epic-2-retrospective: done
+
+  epic-3: done
+  3-1-public-projection-serializer-and-privacy-boundary: done
+  3-2-browse-the-public-directory: done
+  3-3-view-a-slimmers-public-profile-and-chart: done
+  3-4-activity-feed-with-generated-activities: done
+  epic-3-retrospective: done
+
+  epic-4: done
+  4-1-comment-on-an-activity: done
+  4-2-start-a-private-conversation: done
+  4-3-view-conversations-inbox-and-thread-history: done
+  epic-4-retrospective: done
+
+  epic-5: done
+  5-1-converse-with-dr-cynthia-scripted-coach: done
+  5-2-pwa-installability: done
+  epic-5-retrospective: done
